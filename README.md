@@ -68,7 +68,7 @@ See [training codes based LLaVA](llava-train_videochat) for VideoChat-Flash and 
 
 
 
-## :bar_chart: [NIAH](./BENCHMARK.md)
+## :bar_chart: [NIAH](./xtuner-eval_niah/README.md)
 
 
 ![alt text](img/mhniah.png)
